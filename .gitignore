@@ -100,3 +100,8 @@ latex/config.yaml
 # Generated LMS packages (export_text2qti.py); the published copies go to ThinkPython/quizzes/
 soln/quizzes/build/
 soln/quizzes/__pycache__/
+
+.env
+/.venv/
+AGENTS.md
+/translation/
